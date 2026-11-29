@@ -9,7 +9,19 @@
     "geom:bbox":"-71.97949,-37.40421,-71.97949,-37.40421",
     "geom:latitude":-37.40421,
     "geom:longitude":-71.97949,
+    "gn:admin1_code":"06",
+    "gn:asciiname":"Villa Mercedes",
+    "gn:country_code":"CL",
+    "gn:dem":342,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11947989,
+    "gn:latitude":-37.40421,
+    "gn:longitude":-71.97949,
+    "gn:modification_date":"2026-03-27",
+    "gn:name":"Villa Mercedes",
     "gn:population":131936,
+    "gn:timezone":"America/Santiago",
     "iso:country":"CL",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102063151 (B\u00edo-B\u00edo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11947989: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11947989"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895092748,
-    "wof:lastmodified":1795747355,
+    "wof:lastmodified":1795932422,
     "wof:name":"Villa Mercedes",
     "wof:parent_id":102063151,
     "wof:placetype":"locality",
