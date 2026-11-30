@@ -27,6 +27,12 @@
     "lbl:bbox":"-73.52911,-42.58699,-73.48911,-42.54699",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8930879321566: \"cb401bd3-dbd6-4204-83e0-b692a7289b66\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3969618
+        "gn:id":3969618,
+        "ovtr:id":"cb401bd3-dbd6-4204-83e0-b692a7289b66"
     },
     "wof:country":"CL",
     "wof:geomhash":"3486eb40565b311db59175fb0faf8419",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1226721085,
-    "wof:lastmodified":1566644750,
+    "wof:lastmodified":1796066469,
     "wof:name":"Huechuchelin",
     "wof:parent_id":102063115,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"-71.67627,-35.59647,-71.63627,-35.55647",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8799747379791: \"ad66f3e1-de34-4529-b539-ab6a505fc3fa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3877999
+        "gn:id":3877999,
+        "ovtr:id":"ad66f3e1-de34-4529-b539-ab6a505fc3fa"
     },
     "wof:country":"CL",
     "wof:geomhash":"e37b8e71a5933538e1a6c4dc23df55f2",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343539461,
-    "wof:lastmodified":1566644234,
+    "wof:lastmodified":1796066469,
     "wof:name":"Orillas del Maule",
     "wof:parent_id":102063097,
     "wof:placetype":"locality",

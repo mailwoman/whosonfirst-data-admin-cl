@@ -27,6 +27,12 @@
     "lbl:bbox":"-71.19982,-31.05593,-71.15982,-31.01593",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8155515972259: \"1f3d4996-d913-4fdf-b06c-6b7eae703aeb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11230062
+        "gn:id":11230062,
+        "ovtr:id":"1f3d4996-d913-4fdf-b06c-6b7eae703aeb"
     },
     "wof:country":"CL",
     "wof:geomhash":"e3cdff570dcfce1d46c385376b578e86",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1226336689,
-    "wof:lastmodified":1566644762,
+    "wof:lastmodified":1796066469,
     "wof:name":"El Guacho",
     "wof:parent_id":102063113,
     "wof:placetype":"locality",

@@ -15,6 +15,12 @@
     "lbl:latitude":-33.46813,
     "lbl:longitude":-70.750591,
     "lbl:max_zoom":18.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row spr id=102016915 name=Santiago: \"Pudahuel is a commune of Greater Santiago and not part of Maip\u00fa, and the record has no parent.\"",
+            "property":"wof:parent_id"
+        }
+    ],
     "mps:latitude":-33.46813,
     "mps:longitude":-70.750591,
     "mz:hierarchy_label":1,
@@ -111,12 +117,11 @@
     ],
     "src:lbl_centroid":"mapshaper",
     "wof:belongsto":[
-        85682207,
-        102191577,
         85633057,
+        85682207,
         102016915,
         102063117,
-        102017409
+        102191577
     ],
     "wof:breaches":[],
     "wof:concordances":{
@@ -137,20 +142,12 @@
             "locality_id":102016915,
             "neighbourhood_id":85765877,
             "region_id":85682207
-        },
-        {
-            "continent_id":102191577,
-            "country_id":85633057,
-            "county_id":102063117,
-            "locality_id":102017409,
-            "neighbourhood_id":85765877,
-            "region_id":85682207
         }
     ],
     "wof:id":85765877,
-    "wof:lastmodified":1582316299,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pudahuel",
-    "wof:parent_id":-1,
+    "wof:parent_id":102016915,
     "wof:placetype":"neighbourhood",
     "wof:repo":"whosonfirst-data-admin-cl",
     "wof:superseded_by":[],

@@ -28,6 +28,12 @@
     "lbl:bbox":"-72.0102,-40.33471,-71.9702,-40.29471",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8593231944670: \"1f508c83-899a-47df-86bf-c2b0e1b46e3e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3872682
+        "gn:id":3872682,
+        "ovtr:id":"1f508c83-899a-47df-86bf-c2b0e1b46e3e"
     },
     "wof:country":"CL",
     "wof:geomhash":"f4dbbabc03efb58fe8a86cd025fff824",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326701751,
-    "wof:lastmodified":1566643977,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rupameica",
     "wof:parent_id":102063189,
     "wof:placetype":"locality",

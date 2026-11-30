@@ -28,6 +28,12 @@
     "lbl:bbox":"-72.6712,-41.0472,-72.6312,-41.0072",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8442618424886: \"8b759e6e-a0e2-4e7c-8f52-b64b9fbae4a5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3874981
+        "gn:id":3874981,
+        "ovtr:id":"8b759e6e-a0e2-4e7c-8f52-b64b9fbae4a5"
     },
     "wof:country":"CL",
     "wof:geomhash":"9eac1fa219bf7384e0296c409a8f5efe",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1225816471,
-    "wof:lastmodified":1566644776,
+    "wof:lastmodified":1796066469,
     "wof:name":"Puerto Clocker",
     "wof:parent_id":102063121,
     "wof:placetype":"locality",

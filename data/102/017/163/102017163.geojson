@@ -15,6 +15,12 @@
     "lbl:longitude":-70.575859,
     "lbl:max_zoom":13.0,
     "lbl:min_zoom":7.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=102017163 name=Puente bajo language=eng privateuse=preferred: \"Puente bajo (low bridge) is not a name of Puente Alto.\"",
+            "property":"name:eng_x_preferred"
+        }
+    ],
     "mps:latitude":-33.600582,
     "mps:longitude":-70.575859,
     "mz:hierarchy_label":1,
@@ -58,9 +64,6 @@
     ],
     "name:ell_x_preferred":[
         "\u03a0\u03bf\u03c5\u03ad\u03bd\u03c4\u03b5 \u0386\u03bb\u03c4\u03bf"
-    ],
-    "name:eng_x_preferred":[
-        "Puente bajo"
     ],
     "name:eng_x_variant":[
         "Puente Alto"
@@ -256,7 +259,7 @@
         }
     ],
     "wof:id":102017163,
-    "wof:lastmodified":1690866889,
+    "wof:lastmodified":1796066469,
     "wof:name":"Puente Alto",
     "wof:parent_id":102063137,
     "wof:placetype":"locality",

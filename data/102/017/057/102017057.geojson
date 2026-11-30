@@ -30,6 +30,13 @@
     "lbl:longitude":-70.745937,
     "lbl:max_zoom":13.0,
     "lbl:min_zoom":8.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 3873775: \"Rancagua\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/3873775"
+        }
+    ],
     "mps:latitude":-34.168002,
     "mps:longitude":-70.745937,
     "mz:hierarchy_label":1,
@@ -438,7 +445,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3879062,
+        "gn:id":3873775,
         "gp:id":349867,
         "qs_pg:id":150612,
         "wd:id":"Q4582",
@@ -470,7 +477,7 @@
         }
     ],
     "wof:id":102017057,
-    "wof:lastmodified":1706239389,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rancagua",
     "wof:parent_id":102063155,
     "wof:placetype":"locality",

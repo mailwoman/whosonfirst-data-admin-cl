@@ -28,6 +28,12 @@
     "lbl:bbox":"-72.60333,-36.77,-72.56333,-36.73",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8769140778433: \"575b21a2-7dd7-423b-b4a7-647e0c0edcbd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3876711
+        "gn:id":3876711,
+        "ovtr:id":"575b21a2-7dd7-423b-b4a7-647e0c0edcbd"
     },
     "wof:country":"CL",
     "wof:geomhash":"c880ebaef48965558f59b9fab31a814e",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276680639,
-    "wof:lastmodified":1566644432,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pena Blanca",
     "wof:parent_id":102063109,
     "wof:placetype":"locality",

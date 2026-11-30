@@ -28,6 +28,12 @@
     "lbl:bbox":"-71.02615,-34.68715,-70.98615,-34.64715",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8308826481038: \"6426a180-17a7-4e21-b3e3-445d53f723d3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3893126
+        "gn:id":3893126,
+        "ovtr:id":"6426a180-17a7-4e21-b3e3-445d53f723d3"
     },
     "wof:country":"CL",
     "wof:geomhash":"c11e71b4ade60261f319a99843719c11",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226428055,
-    "wof:lastmodified":1566644756,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cuesta de Los Gonzalez",
     "wof:parent_id":102063157,
     "wof:placetype":"locality",

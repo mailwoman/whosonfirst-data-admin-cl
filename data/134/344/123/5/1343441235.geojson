@@ -28,6 +28,12 @@
     "lbl:bbox":"-71.48864,-33.90353,-71.44864,-33.86353",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8506124810443: \"8c81299b-f4c6-4bbc-947e-bbf84a3d94f7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3883137
+        "gn:id":3883137,
+        "ovtr:id":"8c81299b-f4c6-4bbc-947e-bbf84a3d94f7"
     },
     "wof:country":"CL",
     "wof:geomhash":"69b1a49884cc2f9397e729893e05937a",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343441235,
-    "wof:lastmodified":1566644278,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lingo Lingo",
     "wof:parent_id":102063083,
     "wof:placetype":"locality",

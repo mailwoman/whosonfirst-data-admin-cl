@@ -17,6 +17,12 @@
     "lbl:bbox":"-70.62485,-33.58619,-70.42485,-33.38619",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=890518175 name=la Reina language=eng privateuse=variant: \"La Reina is the neighbouring comuna to the north, not a name of Pe\u00f1alol\u00e9n.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -34,9 +40,6 @@
     ],
     "name:eng_x_preferred":[
         "Pe\u00f1alol\u00e9n"
-    ],
-    "name:eng_x_variant":[
-        "la Reina"
     ],
     "name:eus_x_preferred":[
         "Pe\u00f1alol\u00e9n"
@@ -141,7 +144,7 @@
         }
     ],
     "wof:id":890518175,
-    "wof:lastmodified":1690866990,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pe\u00f1alolen",
     "wof:parent_id":102063117,
     "wof:placetype":"localadmin",

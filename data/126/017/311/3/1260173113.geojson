@@ -28,6 +28,12 @@
     "lbl:bbox":"-70.92174,-31.75608,-70.88174,-31.71608",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8291201721334: \"7da480af-facf-4bd8-8dc0-c9fbab7dc57c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3890359
+        "gn:id":3890359,
+        "ovtr:id":"7da480af-facf-4bd8-8dc0-c9fbab7dc57c"
     },
     "wof:country":"CL",
     "wof:geomhash":"38601db1da9f8bef9322d8f8bb7b3625",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1260173113,
-    "wof:lastmodified":1566644524,
+    "wof:lastmodified":1796066469,
     "wof:name":"El Senor de la Tierra",
     "wof:parent_id":102063179,
     "wof:placetype":"locality",

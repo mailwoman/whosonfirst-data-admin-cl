@@ -28,6 +28,12 @@
     "lbl:bbox":"-68.82326,-19.26436,-68.78326,-19.22436",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8048867712061: \"d3555836-1d18-4c50-b001-89c5e8ca79df\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3893618
+        "gn:id":3893618,
+        "ovtr:id":"d3555836-1d18-4c50-b001-89c5e8ca79df"
     },
     "wof:country":"CL",
     "wof:geomhash":"373fa2e5a717e20d296e33736e4253d4",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1344040447,
-    "wof:lastmodified":1566644270,
+    "wof:lastmodified":1796066469,
     "wof:name":"Coraguaila",
     "wof:parent_id":890517491,
     "wof:placetype":"locality",

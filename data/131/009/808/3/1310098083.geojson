@@ -28,6 +28,12 @@
     "lbl:bbox":"-71.24946,-37.74675,-71.20946,-37.70675",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8923514646728: \"cff7051b-1e56-4a31-98ea-f0c29a3a2b82\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3869297
+        "gn:id":3869297,
+        "ovtr:id":"cff7051b-1e56-4a31-98ea-f0c29a3a2b82"
     },
     "wof:country":"CL",
     "wof:geomhash":"84199a8bff3f49967c14963235872cfb",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310098083,
-    "wof:lastmodified":1566644546,
+    "wof:lastmodified":1796066469,
     "wof:name":"Trapatrapa",
     "wof:parent_id":102063151,
     "wof:placetype":"locality",

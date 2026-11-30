@@ -28,6 +28,12 @@
     "lbl:bbox":"-73.53871,-42.28573,-73.49871,-42.24573",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8941503428344: \"91b64ff2-604f-4820-949b-6fa9f1972049\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3969613
+        "gn:id":3969613,
+        "ovtr:id":"91b64ff2-604f-4820-949b-6fa9f1972049"
     },
     "wof:country":"CL",
     "wof:geomhash":"ac4b98633d92e8af87c7b17360f15dc9",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310076499,
-    "wof:lastmodified":1566644544,
+    "wof:lastmodified":1796066469,
     "wof:name":"Puchabran",
     "wof:parent_id":102063115,
     "wof:placetype":"locality",

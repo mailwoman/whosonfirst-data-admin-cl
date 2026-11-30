@@ -27,6 +27,12 @@
     "lbl:bbox":"-70.36984,-28.84428,-70.32984,-28.80428",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8064268340149: \"9c07ec3c-31b3-4502-abb9-8ec4918ca85e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11208764
+        "gn:id":11208764,
+        "ovtr:id":"9c07ec3c-31b3-4502-abb9-8ec4918ca85e"
     },
     "wof:country":"CL",
     "wof:geomhash":"7fd157aa0b2b620969256d738c849897",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1360008535,
-    "wof:lastmodified":1566644573,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chihuinto",
     "wof:parent_id":102063175,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"-73.77901,-42.4784,-73.73901,-42.4384",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8315882279950: \"4766948a-43e2-4dfc-8ece-a33733a174ee\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3969886
+        "gn:id":3969886,
+        "ovtr:id":"4766948a-43e2-4dfc-8ece-a33733a174ee"
     },
     "wof:country":"CL",
     "wof:geomhash":"7c4c63aff8a2993e4609e92f6ef746f4",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1310671825,
-    "wof:lastmodified":1566644568,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tenten",
     "wof:parent_id":102063115,
     "wof:placetype":"locality",

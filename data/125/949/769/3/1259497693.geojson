@@ -28,6 +28,12 @@
     "lbl:bbox":"-71.20333,-33.20333,-71.16333,-33.16333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8611263028536: \"117f2590-1082-446c-8cc3-23d58a973d82\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3884554
+        "gn:id":3884554,
+        "ovtr:id":"117f2590-1082-446c-8cc3-23d58a973d82"
     },
     "wof:country":"CL",
     "wof:geomhash":"bad0324fab4aab377ed3137b9e859c85",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259497693,
-    "wof:lastmodified":1566644730,
+    "wof:lastmodified":1796066469,
     "wof:name":"Las Canales",
     "wof:parent_id":1108721747,
     "wof:placetype":"locality",

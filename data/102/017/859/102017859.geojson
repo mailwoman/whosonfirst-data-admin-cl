@@ -14,6 +14,28 @@
     "lbl:longitude":-70.688168,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=102017859 name=\u0645\u0631\u06a9\u0632\u06cc language=fas privateuse=preferred: \"The Persian, Hebrew and Hungarian rows are translations of the word \"central\", and the Indonesian row means \"Estaci\u00f3n Central railway station\", a description of the station.\"",
+            "property":"name:fas_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=102017859 name=\u05de\u05e8\u05db\u05d6 language=heb privateuse=preferred: \"The Persian, Hebrew and Hungarian rows are translations of the word \"central\", and the Indonesian row means \"Estaci\u00f3n Central railway station\", a description of the station.\"",
+            "property":"name:heb_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=102017859 name=K\u00f6z\u00e9p language=hun privateuse=preferred: \"The Persian, Hebrew and Hungarian rows are translations of the word \"central\", and the Indonesian row means \"Estaci\u00f3n Central railway station\", a description of the station.\"",
+            "property":"name:hun_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=102017859 name=Stasiun kereta api Estaci\u00f3n Central language=ind privateuse=preferred: \"The Persian, Hebrew and Hungarian rows are translations of the word \"central\", and the Indonesian row means \"Estaci\u00f3n Central railway station\", a description of the station.\"",
+            "property":"name:ind_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=102017859 name=Santiago de Chile Central language=pol privateuse=preferred: \"The Persian, Hebrew and Hungarian rows are translations of the word \"central\", and the Indonesian row means \"Estaci\u00f3n Central railway station\", a description of the station.\"",
+            "property":"name:pol_x_preferred"
+        }
+    ],
     "mps:latitude":-33.453654,
     "mps:longitude":-70.688168,
     "mz:hierarchy_label":1,
@@ -37,24 +59,12 @@
     "name:eus_x_preferred":[
         "Estaci\u00f3n Central"
     ],
-    "name:fas_x_preferred":[
-        "\u0645\u0631\u06a9\u0632\u06cc"
-    ],
     "name:fas_x_variant":[
         "\u0627\u0633\u062a\u0627\u06a9\u06cc\u0648\u0646",
         "\u0627\u0633\u062a\u0627\u06a9\u06cc\u0648\u0646\u060c \u0634\u06cc\u0644\u06cc"
     ],
     "name:fra_x_preferred":[
         "Estaci\u00f3n Central"
-    ],
-    "name:heb_x_preferred":[
-        "\u05de\u05e8\u05db\u05d6"
-    ],
-    "name:hun_x_preferred":[
-        "K\u00f6z\u00e9p"
-    ],
-    "name:ind_x_preferred":[
-        "Stasiun kereta api Estaci\u00f3n Central"
     ],
     "name:ita_x_preferred":[
         "Estaci\u00f3n Central"
@@ -70,9 +80,6 @@
     ],
     "name:oci_x_preferred":[
         "Estaci\u00f3n Central"
-    ],
-    "name:pol_x_preferred":[
-        "Santiago de Chile Central"
     ],
     "name:por_x_preferred":[
         "Estaci\u00f3n Central"
@@ -158,7 +165,7 @@
     "wof:lang":[
         "spa"
     ],
-    "wof:lastmodified":1690866865,
+    "wof:lastmodified":1796066469,
     "wof:name":"Central",
     "wof:parent_id":102063117,
     "wof:placetype":"locality",

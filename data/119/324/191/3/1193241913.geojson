@@ -28,6 +28,12 @@
     "lbl:bbox":"-73.0302,-39.81244,-72.9902,-39.77244",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8162138575123: \"29999daa-6bc3-4a51-92b5-ee22c9ee4c69\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3897251
+        "gn:id":3897251,
+        "ovtr:id":"29999daa-6bc3-4a51-92b5-ee22c9ee4c69"
     },
     "wof:country":"CL",
     "wof:geomhash":"bfc9d7534d44a74432c571f2452ab5e2",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1193241913,
-    "wof:lastmodified":1566644506,
+    "wof:lastmodified":1796066469,
     "wof:name":"Callecalle",
     "wof:parent_id":102063183,
     "wof:placetype":"locality",

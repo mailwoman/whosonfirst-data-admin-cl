@@ -28,6 +28,12 @@
     "lbl:bbox":"-73.57889,-42.32356,-73.53889,-42.28356",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8601206854534: \"84c93701-efe2-4f5c-aac4-288028b8cfe9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3969587
+        "gn:id":3969587,
+        "ovtr:id":"84c93701-efe2-4f5c-aac4-288028b8cfe9"
     },
     "wof:country":"CL",
     "wof:geomhash":"81de5d8f58b17f83a428ba5e15645751",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343644977,
-    "wof:lastmodified":1566644237,
+    "wof:lastmodified":1796066469,
     "wof:name":"Teguaco",
     "wof:parent_id":102063115,
     "wof:placetype":"locality",

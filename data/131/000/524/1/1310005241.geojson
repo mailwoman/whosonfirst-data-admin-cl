@@ -28,6 +28,12 @@
     "lbl:bbox":"-70.5605,-27.34107,-70.5205,-27.30107",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8965339814488: \"d2135805-4b26-422e-b5c7-a227e8045070\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3892226
+        "gn:id":3892226,
+        "ovtr:id":"d2135805-4b26-422e-b5c7-a227e8045070"
     },
     "wof:country":"CL",
     "wof:geomhash":"a5b851d7ba8ac9cf25c0a1f2080fb273",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1310005241,
-    "wof:lastmodified":1566644545,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dos Hermanos",
     "wof:parent_id":102063143,
     "wof:placetype":"locality",

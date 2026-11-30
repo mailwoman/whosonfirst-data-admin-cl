@@ -28,6 +28,12 @@
     "lbl:bbox":"-72.33389,-36.37431,-72.29389,-36.33431",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8504413796424: \"28901b89-dd12-47d8-8563-dd2893127b56\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3869522
+        "gn:id":3869522,
+        "ovtr:id":"28901b89-dd12-47d8-8563-dd2893127b56"
     },
     "wof:country":"CL",
     "wof:geomhash":"6b02fd7581b83ba8581564df8f47483b",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1310403453,
-    "wof:lastmodified":1566644540,
+    "wof:lastmodified":1796066469,
     "wof:name":"Torrecilla",
     "wof:parent_id":102063109,
     "wof:placetype":"locality",

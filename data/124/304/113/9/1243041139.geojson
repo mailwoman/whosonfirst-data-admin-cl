@@ -28,6 +28,12 @@
     "lbl:bbox":"-68.91253,-19.08249,-68.87253,-19.04249",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8481072411816: \"31facd50-51db-482b-96bc-d4cd80b2f1dc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3877304
+        "gn:id":3877304,
+        "ovtr:id":"31facd50-51db-482b-96bc-d4cd80b2f1dc"
     },
     "wof:country":"CL",
     "wof:geomhash":"0d3088ee047bc3e17beb92489564bb09",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1243041139,
-    "wof:lastmodified":1566644695,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pansuta",
     "wof:parent_id":890517491,
     "wof:placetype":"locality",
